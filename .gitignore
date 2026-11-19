@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 output.png
+.pytest_cache/
+.DS_Store

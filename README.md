@@ -1,5 +1,9 @@
 # Singleline JP Font
 
+**配布:** 本版 (v1.0.0) は [BOOTH](https://furinlab.booth.pm/items/9050447) でも配布しています (無料版 / 応援版100円、内容は同一です)。
+
+**V2以降について:** 後継バージョンは有料版として別途配布します。本リポジトリには含まれず、開発は非公開で行われています。ライセンスの版ごとの整理は [LICENSING.md](LICENSING.md) を参照してください。
+
 小さな画面向けの独自単線ビットマップ文字セット。18px / 24px、計2,584文字。常用漢字2,136字、ひらがな・カタカナ、ASCII、全角英数字、記号を収録します。★●▲▼■は塗りつぶしです。
 
 [全収録文字](assets/fonts/CHARACTERS.md) · [検索可能なカタログ](assets/fonts/catalog.html) · [出典とライセンス](NOTICE.md)
@@ -38,7 +42,7 @@ pixels = font.mask('日本語 ABC')   # NumPy bool配列
 
 線分は24単位の座標から1px幅・アンチエイリアスなしで生成します。`glyphs/kanji.py`・`hiragana.py`・`katakana.py`・`ascii.py`が字種別の正本、`symbols.py`が記号です。同一の線分は`paths.py`で共有します。旧部品合成器と重複した字形・後勝ちの修正定義を除去し、確定済みの全座標とPNGを維持しています。`custom_*_strokes.py`は既存利用者向けの薄い入口です。生成物のJSONに出典とハッシュを記録します。
 
-コード・独自線分は元プロジェクトのAGPL v3、外部構成データと日本語生成物の扱いは[NOTICE.md](NOTICE.md)を参照してください。ゲーム、通信、Pi制御、旧フォント資産は含みません。
+**ライセンス:** 原著作者が権利を持つプログラムは **GPL-2.0-only OR AGPL-3.0-only** (選択式)、**V1.0.0のオリジナルフォント資産にはApache-2.0の追加許諾** があります。外部構成データと出典の扱いは [NOTICE.md](NOTICE.md)、版ごとの正確な範囲は [LICENSING.md](LICENSING.md) を参照してください。ゲーム、通信、Pi制御などの本体資産は含みません。
 
 ## インストール用 TrueType
 
