@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # Singleline JP Font
 
 **配布:** 本版 (v1.0.0) は [BOOTH](https://furinlab.booth.pm/items/9050447) でも配布しています (無料版 / 応援版100円、内容は同一です)。
@@ -63,3 +65,7 @@ pixels = font.mask('日本語 ABC')   # NumPy bool配列
 TTF生成は[fontTools FontBuilder](https://github.com/fonttools/fonttools/blob/main/Lib/fontTools/fontBuilder.py)を使用します。TTFにも既存の出典・ライセンス条件を引き継ぎます。
 
 ![TTF preview](fonts/preview.png)
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
